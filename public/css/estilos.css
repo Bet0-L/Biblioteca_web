@@ -1,0 +1,127 @@
+body {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.6)),
+        url('../images/bg.png') no-repeat;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.classic-button {
+    height: 48px;
+    width: 140px;
+    cursor: pointer;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.24);
+    color: #fff;
+    border: 1.5px solid #fff;
+    font-weight: bold;
+    font-size: 24px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.classic-button:hover {
+    background-color: #fff;
+    color: rgb(0, 0, 0);
+}
+.google-button{
+    height: 48px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+    padding:10px;
+    width: 240px;
+    cursor: pointer;
+    border-radius: 15px;
+    background-color: #fff;
+    color: #000000;
+    border: 1.5px solid #000000;
+    font-weight: bold;
+    font-size: 24px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.google-button:hover{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+}
+
+a {
+    text-decoration: none;
+}
+.buttons-xd{
+    margin: 10px 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+}
+.texto-1{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    flex-direction: column;
+    padding: 0;
+    margin-top: 100px;
+}
+.texto-1 h1{
+    color: #fff;
+    font-size: 100px;
+    font-family: Arial;
+    margin: 0 auto;
+}
+.texto-1 p{
+    color: #fff;
+    font-size: 16px;
+    font-family:Arial;
+}
+.baltazar-n{
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: auto;
+    height: auto;
+    max-width: 60vw;  
+    max-height: 60vh; 
+
+    pointer-events: none;
+    z-index: -1;
+}
+/* 📱 Responsive rápido */
+@media (max-width: 768px) {
+
+  .texto-1 {
+    margin-top: 60px;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .texto-1 h1 {
+    font-size: 48px; /* antes 100px */
+  }
+
+  .texto-1 p {
+    font-size: 14px;
+  }
+
+  .buttons-xd {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .classic-button,
+  .google-button {
+    width: 100%;
+    max-width: 280px;
+    font-size: 18px;
+  }
+
+  .baltazar-n {
+    max-width: 80vw;
+    max-height: 40vh;
+  }
+}
